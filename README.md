@@ -176,6 +176,7 @@ C2PA adds cryptographically signed metadata ("manifests") to media files contain
 
 - [Content Credentials Verify](https://contentcredentials.org/verify) - Official web tool for verifying C2PA content
 - [isGenAI C2PA checker](https://isgenai.com/tools/c2pa-checker) - Free web tool that reads C2PA manifests and reports cryptographic validation and signer trust as separate findings, alongside IPTC AI labels
+- [Lolly Verify](https://lolly.tools/verify) - Open-source (MPL-2.0) browser, desktop, CLI and MCP tool for inspecting C2PA 1.x/2.x Content Credentials locally with zero uploads, plus on-device and self-hosted organizational C2PA signing ([docs](https://lolly.tools/info/trust/content-credentials-identity.html)).
 ---
 
 ## 📖 Learning Resources
